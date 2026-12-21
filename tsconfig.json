@@ -1,0 +1,37 @@
+{
+	"compilerOptions": {
+		// required
+		"preserveSymlinks": true,
+		"noImplicitAny": true,
+		"allowSyntheticDefaultImports": true,
+		"downlevelIteration": true,
+		"jsx": "react",
+		"jsxFactory": "React.createElement",
+		"jsxFragmentFactory": "React.Fragment",
+		"module": "commonjs",
+		"moduleResolution": "Node",
+		"noLib": true,
+		"skipLibCheck": true,
+		"resolveJsonModule": true,
+		"experimentalDecorators": true,
+		"forceConsistentCasingInFileNames": true,
+		"moduleDetection": "force",
+		"strict": true,
+		"target": "ESNext",
+		"typeRoots": ["./node_modules/@rbxts", "./node_modules/@yuri"],
+		"paths": {
+			"*": ["./src/*"],
+			"@rbxts/*": ["./node_modules/@rbxts/*"],
+			"@yuri/universal": ["./node_modules/@yuri/universal"],
+			"Networking/*": ["./src/shared/Networking/*"],
+		},
+
+		// configurable
+		"rootDir": "src",
+		"outDir": "out",
+		"baseUrl": "./",
+		"incremental": true,
+		"tsBuildInfoFile": "out/tsconfig.tsbuildinfo",
+	},
+	"include": ["src", "types"],
+}
